@@ -4,4 +4,4 @@ A utility for  creating C++ wrapper classes for a Java Library(.jar file) or cla
 
 * [Build](https://github.com/wshackle/java4cpp/wiki/Build)
 * [Run](https://github.com/wshackle/java4cpp/wiki/Run)
-* Examples
+* [Examples](https://github.com/wshackle/java4cpp/wiki/Run)
