@@ -2,6 +2,6 @@ Welcome to the java4cpp wiki!
 
 A utility for  creating C++ wrapper classes for a Java Library(.jar file) or class file.
 
-* Build
+* Build : https://github.com/wshackle/java4cpp/wiki/Build
 * Run
 * Examples
